@@ -99,6 +99,17 @@
     - gutyina.gergo.2@gmail.com
   licenses:
     - GPL-3.0-only
+- repo: nix_stable_26_11
+  srcname: isd
+  visiblename: isd
+  version: 0.6.3
+  origversion: null
+  status: newest
+  summary: TUI to interactively work with systemd units
+  maintainers:
+    - gutyina.gergo.2@gmail.com
+  licenses:
+    - GPL-3.0-only
 - repo: nix_unstable
   srcname: isd
   visiblename: isd
@@ -110,14 +121,3 @@
     - gutyina.gergo.2@gmail.com
   licenses:
     - GPL-3.0-only
-- repo: parabola
-  subrepo: extra
-  srcname: isd
-  binname: isd
-  visiblename: isd
-  version: 0.6.3
-  origversion: 0.6.3-1
-  status: newest
-  summary: An interactive systemd TUI
-  licenses:
-    - GPL-3.0-or-later
